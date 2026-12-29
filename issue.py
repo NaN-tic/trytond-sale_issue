@@ -67,6 +67,22 @@ class Issue(ModelSQL, ModelView):
             name = 'party'
         return [('sale.' + name,) + tuple(clause[1:])]
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.category:
+            parts.append(self.category.rec_name)
+        if self.subject:
+            parts.append(self.subject)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('category.rec_name', *clause[1:]),
+            ('subject', *clause[1:]),
+            ]
+
 
 class Sale(metaclass=PoolMeta):
     __name__ = 'sale.sale'
