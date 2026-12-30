@@ -88,19 +88,19 @@ msgstr "Incidències causades"
 
 msgctxt "model:ir.action,name:act_issue_party_form"
 msgid "Sale Issues"
-msgstr "Incidencies venda"
+msgstr "Incidències de venda"
 
 msgctxt "model:ir.action,name:act_issue_sale_form"
 msgid "Issues"
-msgstr "Incidencies"
+msgstr "Incidències"
 
 msgctxt "model:ir.action,name:act_sale_issue"
 msgid "Issues"
-msgstr "Incidencies"
+msgstr "Incidències"
 
 msgctxt "model:ir.action,name:act_sale_issue_category"
 msgid "Issue Category"
-msgstr "Categoria d'incidencia"
+msgstr "Categoria d'incidència"
 
 msgctxt "model:ir.ui.menu,name:menu_sale_issue"
 msgid "Issue"
@@ -108,28 +108,60 @@ msgstr "Incidència"
 
 msgctxt "model:ir.ui.menu,name:menu_sale_issue_category"
 msgid "Issue Category"
-msgstr "Categoria d'incidencia"
+msgstr "Categoria d'incidència"
 
 msgctxt "model:res.group,name:group_sale_issue"
 msgid "Sale Issue"
-msgstr "Incidencies de vendes"
+msgstr "Incidències de vendes"
 
 msgctxt "model:res.group,name:group_sale_issue_admin"
 msgid "Sale Issue Administration"
-msgstr "Administració d'incidencies de vendes"
+msgstr "Administració d'incidències de vendes"
 
 msgctxt "model:sale.issue,name:"
 msgid "Issues"
-msgstr "Incidencies"
+msgstr "Incidències"
 
 msgctxt "model:sale.issue.category,name:"
 msgid "Issue Category"
-msgstr "Categoria d'incidencia"
+msgstr "Categoria d'incidència"
 
 msgctxt "view:sale.issue.category:"
 msgid "Issue Category"
-msgstr "Categoria d'incidencia"
+msgstr "Categoria d'incidència"
 
 msgctxt "view:sale.issue:"
 msgid "Issue"
 msgstr "Incidència"
+
+msgctxt "field:party.party,caused_issues:"
+msgid "Caused Issues"
+msgstr "Incidències causades"
+
+msgctxt "field:party.party,sale_issues:"
+msgid "Sale Issues"
+msgstr "Incidències de venda"
+
+msgctxt "field:sale.issue,currency:"
+msgid "Currency"
+msgstr "Moneda"
+
+msgctxt "field:sale.issue,description:"
+msgid "Description"
+msgstr "Descripció"
+
+msgctxt "field:sale.sale,issues:"
+msgid "Issues"
+msgstr "Incidències"
+
+msgctxt "model:ir.rule.group,name:rule_group_sale_issue"
+msgid "Sale Issue Company"
+msgstr "Empresa de la incidència de venda"
+
+msgctxt "model:sale.issue,string:"
+msgid "Sale Issue"
+msgstr "Incidència de venda"
+
+msgctxt "model:sale.issue.category,string:"
+msgid "Sale Issue Category"
+msgstr "Categoria d'incidència de venda"
