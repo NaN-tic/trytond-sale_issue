@@ -133,3 +133,35 @@ msgstr "Categoria de incidencia"
 msgctxt "view:sale.issue:"
 msgid "Issue"
 msgstr "Incidencia"
+
+msgctxt "field:party.party,caused_issues:"
+msgid "Caused Issues"
+msgstr "Incidencias causadas"
+
+msgctxt "field:party.party,sale_issues:"
+msgid "Sale Issues"
+msgstr "Incidencias de venta"
+
+msgctxt "field:sale.issue,currency:"
+msgid "Currency"
+msgstr "Moneda"
+
+msgctxt "field:sale.issue,description:"
+msgid "Description"
+msgstr "Descripción"
+
+msgctxt "field:sale.sale,issues:"
+msgid "Issues"
+msgstr "Incidencias"
+
+msgctxt "model:ir.rule.group,name:rule_group_sale_issue"
+msgid "Sale Issue Company"
+msgstr "Empresa de la incidencia de venta"
+
+msgctxt "model:sale.issue,string:"
+msgid "Sale Issue"
+msgstr "Incidencia de venta"
+
+msgctxt "model:sale.issue.category,string:"
+msgid "Sale Issue Category"
+msgstr "Categoría de incidencia de venta"
